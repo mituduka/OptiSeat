@@ -1,6 +1,6 @@
 # ASP ソルバ
 clingo>=5.8.2
-clorm>=1.6.2
+clorm>=1.6.3
 
 # Web フレームワーク
 fastapi>=0.141.1
