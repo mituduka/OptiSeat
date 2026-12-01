@@ -9,7 +9,7 @@ pydantic>=2.13.5
 
 # テスト・開発ツール
 pytest>=9.1.1
-pytest-asyncio>=1.4.0
+pytest-asyncio>=1.5.0
 httpx>=0.28.1
 
 # Linter / Formatter
